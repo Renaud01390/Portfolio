@@ -1,0 +1,16 @@
+
+@theme {
+  --color-sky-50: #f0f9ff;
+  --color-sky-100: #e0f2fe;
+  --color-sky-600: #0284c7;
+  --color-sky-700: #0369a1;
+  --color-blue-600: #2563eb;
+  --color-blue-100: #dbeafe;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-sky-50);
+}
